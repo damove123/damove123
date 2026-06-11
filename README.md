@@ -3,7 +3,7 @@
 ### 👨‍💻 Chi sono
 - 🎓 Studente di Informatica 
 - 🛠️ Appassionato di sviluppo software, ecosistema Apple e ottimizzazione dei sistemi
-- 🗣️ Lingue: Italiano, Inglese e Tedesco 🇩🇪
+- 🗣️ Lingue: Italiano, Inglese
 
 ---
 
