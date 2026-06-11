@@ -9,7 +9,6 @@
 
 ### 📊 Le mie statistiche di GitHub
 
-*Questi grafici si aggiornano automaticamente in tempo reale in base alle tue repository pubbliche (e ai commit privati inseriti nel conteggio).*
 
 #### 📈 Panoramica Attività
 ![Le mie statistiche GitHub](https://github-readme-stats.vercel.app/api?username=damove123&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
